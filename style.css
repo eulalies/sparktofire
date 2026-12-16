@@ -448,7 +448,7 @@ body.is-instant::after {
     font-variant: small-caps;
     color: #DEDEDE;
     font-family: 'Inter', sans-serif;
-    letter-spacing: 0.075rem;
+    letter-spacing: 0.0rem;
     width: calc(100% + 0.075rem);
     font-size: 0.625em;
     line-height: 1.25;
@@ -569,7 +569,7 @@ body.is-instant::after {
     text-align: justify;
     color: #DEDEDE;
     font-family: 'Inter', sans-serif;
-    letter-spacing: 0.075rem;
+    letter-spacing: 0.05rem;
     width: calc(100% + 0.075rem);
     font-size: 0.625em;
     line-height: 1.125;
@@ -2106,7 +2106,7 @@ body.is-instant::after {
     font-family: 'Kdam Thmor Pro', sans-serif;
     letter-spacing: -0.05rem;
     font-size: 0.625em;
-    font-weight: 600;
+    font-weight: 500;
     border-radius: 0rem;
     direction: var(--site-language-direction);
     overflow: hidden;
