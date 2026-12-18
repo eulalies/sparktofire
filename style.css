@@ -181,7 +181,7 @@ body::before {
     transform: scale(1);
     width: 100vw;
     z-index: 0;
-    background-image: url('data:image/svg+xml;charset=utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%20width%3D%22512%22%20height%3D%22512%22%20preserveAspectRatio%3D%22none%22%3E%20%3Cstyle%3E%20rect%20%7B%20fill%3A%20rgba(196,196,196,0.502)%3B%20%7D%20%3C%2Fstyle%3E%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%2250%25%22%20height%3D%2250%25%22%20%2F%3E%20%3Crect%20x%3D%2250%25%22%20y%3D%2250%25%22%20width%3D%2250%25%22%20height%3D%2250%25%22%20%2F%3E%3C%2Fsvg%3E'), linear-gradient(0deg, #D6AC15 0%, #858585 22%, #858585 66%);
+    background-image: url('data:image/svg+xml;charset=utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%20width%3D%22512%22%20height%3D%22512%22%20preserveAspectRatio%3D%22none%22%3E%20%3Cstyle%3E%20rect%20%7B%20fill%3A%20rgba(196,196,196,0.502)%3B%20%7D%20%3C%2Fstyle%3E%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%2250%25%22%20height%3D%2250%25%22%20%2F%3E%20%3Crect%20x%3D%2250%25%22%20y%3D%2250%25%22%20width%3D%2250%25%22%20height%3D%2250%25%22%20%2F%3E%3C%2Fsvg%3E'), linear-gradient(0deg, #DBA700 0%, #858585 22%, #858585 66%);
     background-size: 6px, auto;
     background-position: center, 0% 0%;
     background-repeat: repeat, repeat;
@@ -450,7 +450,7 @@ body.is-instant::after {
     font-family: 'Inter', sans-serif;
     letter-spacing: 0.0rem;
     width: calc(100% + 0.075rem);
-    font-size: 0.625em;
+    font-size: 0.7em;
     line-height: 1.25;
     font-weight: 500;
 }
@@ -2289,7 +2289,7 @@ body.is-instant::after {
     }
 
     .text-component.style-3 {
-        letter-spacing: 0.065625rem;
+        letter-spacing: 0.05rem;
         width: calc(100% + 0.065625rem);
         font-size: 0.625em;
         line-height: 1.25;
